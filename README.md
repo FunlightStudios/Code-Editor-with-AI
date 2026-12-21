@@ -5,8 +5,7 @@ This project is under active development and not production-ready yet.
 
 A modern, intelligent code editor with integrated AI assistance powered by OpenAI's GPT models or Claude 3.5 Sonnet. (DeepSeek coming soon)
 
-![Python Version](https://img.shields.io/badge/python-3.11%2B-blue)
-![PySide6](https://img.shields.io/badge/PySide6-latest-green)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
 ## Features
